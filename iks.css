@@ -1,0 +1,22 @@
+body{
+    background-color: black;
+}
+
+#boxi{
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    height: 60vh;                  /* increase height to avoid letterbox being too small */
+    background-image: url("IKS.webp");
+    background-size: contain;      /* show whole image, may leave empty space */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #000;        /* fill gaps */
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

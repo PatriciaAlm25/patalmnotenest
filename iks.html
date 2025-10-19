@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>IKS — Notes & PYQ Upload</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body{font-family:Arial,sans-serif;background:#F5F0E5;color:#111;margin:20px}
+    .container{max-width:1100px;margin:24px auto;padding:18px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+    h1{margin-top:0}
+    .section{margin-bottom:32px;}
+    .controls{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+    .files{list-style:none;padding:0}
+    .files li{display:flex;justify-content:space-between;align-items:center;padding:8px;border-bottom:1px solid #eee}
+    button{background:#3d2b20;color:#fff;border:none;padding:6px 10px;border-radius:6px;cursor:pointer}
+    a.link{color:#0a66c2;text-decoration:none;margin-right:8px}
+    select,input[type=text]{padding:4px 8px;border-radius:4px;border:1px solid #ccc;}
+    textarea{width:100%;min-height:80px;padding:8px;border-radius:6px;border:1px solid #ccc;}
+    .imp-controls{display:flex;gap:8px;margin-top:8px;}
+    .imp-list{margin-top:10px;}
+    .imp-list li{background:#f7f7e7;padding:6px 10px;border-radius:5px;margin-bottom:6px;}
+  </style>
+</head>
+<header>  <div id="boxi"><div> </header>
+<body>
+
+  <a href="index.html" class="link">← Back</a>
+ 
+  <div class="container">
+    <h1>IKS — Notes & PYQ Upload</h1>
+
+    <!-- NOTES SECTION -->
+    <div class="section">
+      <h2>Notes (Upload by Chapter)</h2>
+      <div class="controls">
+        <label>Chapter:
+          <select id="chapterSelect"></select>
+        </label>
+        <input type="text" id="newChapter" placeholder="Add new chapter">
+        <button id="addChapter">Add Chapter</button>
+        <input id="notesFileInput" type="file" multiple>
+        <button id="uploadNotesBtn">Upload Notes</button>
+      </div>
+      <ul id="notesFileList" class="files"><li>No notes uploaded yet.</li></ul>
+    </div>
+
+    <!-- PYQ SECTION -->
+    <div class="section">
+      <h2>PYQ (Upload by Year)</h2>
+      <div class="controls">
+        <label>Year:
+          <select id="yearSelect"></select>
+          </label>
+        <input type="text" id="newYear" placeholder="Add new year">
+        <button id="addYear">Add Year</button>
+        <input id="pyqFileInput" type="file" multiple>
+        <button id="uploadPyqBtn">Upload PYQ</button>
+      </div>
+      <ul id="pyqFileList" class="files"><li>No PYQ uploaded yet.</li></ul>
+    </div>
+
+    <!-- IMPORTANT POINTS SECTION -->
+    <div class="section">
+      <h2>Important Points</h2>
+      <textarea id="impInput" placeholder="Type your important point here..."></textarea>
+      <div class="imp-controls">
+        <button id="saveImpBtn">Save Point</button>
+        <button id="clearImpBtn">Clear All</button>
+      </div>
+      <ul id="impList" class="imp-list"></ul>
+    </div>
+  </div>
+  <script src="iks.js"></script>
+  <link rel="stylesheet" href="iks.css">

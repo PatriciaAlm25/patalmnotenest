@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NoteNest</title>
+  <link rel="stylesheet" href="notenest.css">
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+// ...existing code...
+<body>
+<div id="box1"></div>
+<div id="box2">
+  <h1 class="brand">NoteNest</h1>
+</div>
+<div id="k1">
+  <div id="kg1">
+    <h3>Your one-stop hub for all subjects, notes, and question papers.
+Stay organized, learn smarter, and access everything you need in just one click.</h3>
+  </div>
+  <div id="kg2"></div>
+</div>
+ 
+
+<div id="boxd"></div>
+// ...existing code...
+<div id="boxp">
+  <h1> <i><u>View the Subjectwise notes and Question papers here.</h1></i></u>
+   </div>
+  <div id="container">
+
+   
+  <a class="box" href="iks.html">IKS</a>
+  <a class="box" href="cti.html">CTI</a>
+  <a class="box" href="fcp.html">FCP</a>
+  <a class="box" href="math.html">MATH</a>
+  <a class="box" href="bee.html">BEE</a>
+  
+</div>
+<div id="smoke"></div>
+<div id="kl"><h2>TO DO LIST</h2>
+</div>
+<div id="harry">
+<div id="hp1"></div>
+<div id="hp2">
+  <div class="todo">
+    <h3 class="todo-title">To‑Do List</h3>
+
+    <form id="todoForm" class="todo-form" autocomplete="off">
+      <input id="todoInput" class="todo-input" type="text" placeholder="Add a task and press Enter" />
+      <button type="submit" class="todo-add">Add</button>
+    </form>
+
+    <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+
+    <div class="todo-footer">
+      <span id="todoCount" class="todo-count">0 items</span>
+      <div class="todo-buttons">
+        <button id="clearCompleted" class="todo-btn">Clear completed</button>
+        <button id="clearAll" class="todo-btn danger">Clear all</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="hp3"></div>
+</div>
+<div id="hp7"><h1>WEEKLY TIMETABLE</h1></div>
+<div id="hp6">
+  
+  <div id="hp8"></div>
+  <div id="hpp"></div>
+  <div id="hp9">
+    <div class="timetable-panel">
+    <div class="timetable-controls">
+      <button id="tt-save" type="button">Save</button>
+      <button id="tt-clear" type="button">Clear All</button>
+      <button id="tt-calc" type="button">Compute Weekly Summary</button>
+      <select id="tt-hour-range">
+        <option value="7-24">7:00 AM - 12:00 AM(midnight)</option>
+       
+      </select>
+    </div>
+
+    <div id="timetable-wrap" aria-live="polite"></div>
+    <div id="tt-summary" class="tt-summary" aria-hidden="true">
+      <h4>Weekly Summary</h4>
+      <div id="tt-summary-list"></div>
+      <div id="tt-summary-total" class="tt-summary-total"></div>
+    </div>
+  </div>
+  </div>
+</div>
+<script src="notenest.js"></script>
+
+</body>
+</html>
+// ...existing code...

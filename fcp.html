@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FCP</title>
+  <link rel="stylesheet" href="fcp.css">
+  <!-- script + UI fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+ <a href="index.html" class="link">← Back</a>
+ // ...existing code...
+  <div id="box1" role="img" aria-label="Fundamentals of Programming using C language">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title"></h1>
+      <p class="hero-sub"></p>
+    </div>
+  </div>
+
+  <div id="box2" class="notes-panel">
+    <h2>Notes</h2>
+
+    <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
+      <label for="chapterCount">Chapters:</label>
+      <input id="chapterCount" type="number" min="1" max="50" value="3" style="width:80px;padding:6px;border-radius:4px;border:1px solid #ccc">
+      <button id="setCountBtn" style="padding:6px 10px;border-radius:6px;cursor:pointer">Set count</button>
+      <button id="resetChapters" title="Reset to default" style="padding:6px 10px;border-radius:6px;cursor:pointer">Reset</button>
+    </div>
+
+    <div class="chapters" role="tablist" aria-label="Chapters"></div>
+
+    <form id="uploadForm" class="upload-form">
+      <input type="file" id="fileInput" multiple accept=".pdf,.doc,.docx,.txt,image/*">
+      <input type="hidden" id="selChapter" name="chapter" value="Chapter 1">
+      <button type="submit" id="uploadBtn">Upload to selected chapter</button>
+    </form>
+
+    <h3>Uploaded for <span id="currentChapter">Chapter 1</span></h3>
+    <ul id="uploadedList" class="files"><li class="empty">No files yet.</li></ul>
+  </div>
+<div id="box3"></div>
+  <div id="box4"></div>
+  <div id="box5"></div>
+  <div id="box6"></div>
+   box 3 display previous years papers. provide an option for users to upload question papers and alter view it
+
+
+// ...existing code...
+  <div id="box3" class="pyq-panel">
+    <h2>Previous Year Question Papers</h2>
+
+    <div class="pyq-controls">
+      <label for="pyqYearSelect">Year:</label>
+      <select id="pyqYearSelect"></select>
+
+      <input id="pyqNewYear" type="text" placeholder="Add year (e.g. 2021)">
+      <button id="pyqAddYear" class="small-btn">Add Year</button>
+
+      <input id="pyqFileInput" type="file" multiple accept=".pdf,.doc,.docx,image/*">
+      <button id="uploadPyqBtn" class="primary-btn">Upload PYQ</button>
+      <button id="refreshPyqBtn" class="small-btn">Refresh</button>
+    </div>
+
+    <h3>Files for <span id="pyqCurrentYear">—</span></h3>
+    <ul id="pyqList" class="files"><li class="empty">No question papers yet.</li></ul>
+  </div>
+
+  <div id="box4" class="imp-panel">
+    <h2>Important Points (Teacher / Personal)</h2>
+    <textarea id="impText" placeholder="Type important points here..." ></textarea>
+    <div class="imp-actions">
+      <button id="impSave">Save Point</button>
+      <button id="impClearAll">Clear All</button>
+    </div>
+    <h3>Saved Points</h3>
+    <ul id="impList" class="imp-list"><li class="empty">No important points yet.</li></ul>
+  </div>
+// ...existing code...
+  <script src="fcp.js"></script>
+</body>
+</html>

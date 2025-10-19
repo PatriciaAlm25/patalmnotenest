@@ -1,0 +1,180 @@
+body{
+    background-color: black;
+}
+
+/* hero image container */
+#box1{
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    min-height: 360px;              /* adjust as needed */
+    height: 40vh;
+    background-image: url("bee.jpg");
+    background-size: contain;         /* ensure image fills the box without distortion */
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* dark gradient overlay to improve text contrast */
+.hero-overlay{
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom right, rgba(0,0,0,0.35), rgba(0,0,0,0.55));
+    pointer-events: none;
+}
+
+/* centered text block */
+.hero-content{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+/* script headline */
+.hero-title{
+    margin: 0;
+    font-family: 'Italianno', serif;
+    font-size: clamp(28px, 6vw, 64px);
+    letter-spacing: 0.5px;
+    text-shadow: 0 4px 18px rgba(0,0,0,0.6);
+}
+
+/* subtitle / secondary text */
+.hero-sub{
+    margin: 8px 0 0 0;
+    font-family: 'Montserrat', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: clamp(14px, 2.5vw, 22px);
+    text-transform: none;
+    opacity: 0.95;
+    text-shadow: 0 3px 12px rgba(0,0,0,0.45);
+}
+
+/* small-screen tweaks */
+@media (max-width: 600px){
+  #box1{ height: 48vh; min-height: 320px; border-radius:6px; }
+  .hero-title{ font-size: clamp(22px, 9vw, 40px); }
+  .hero-sub{ font-size: 14px; }
+}
+
+
+
+/* notes panel (box2) */
+.notes-panel{
+  max-width: 1100px;
+  margin: 24px auto;
+  background: #fff;
+  color:#111;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.notes-panel h2{ margin:0 0 12px 0; font-size:20px; }
+
+.chapters{
+  display:flex;
+  gap:8px;
+  margin-bottom:12px;
+  flex-wrap:wrap;
+}
+.chapter-btn{
+  background:#f0f0f0;
+  border:1px solid #ddd;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:600;
+}
+.chapter-btn:hover{ background:#e8e8e8; }
+.chapter-btn.active{
+  background:#3d2b20;
+  color:#fff;
+  border-color:#3d2b20;
+  box-shadow:0 6px 14px rgba(61,43,32,0.12);
+}
+
+/* upload form */
+.upload-form{ display:flex; gap:10px; align-items:center; margin-bottom:12px; flex-wrap:wrap; }
+.upload-form input[type="file"]{ padding:6px; }
+#uploadBtn{
+  background:#0a66c2;
+  color:#fff;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+#uploadBtn:disabled{ opacity:0.6; cursor:not-allowed; }
+
+/* uploaded list */
+.files{ list-style:none; padding:0; margin:0; }
+.files li{ display:flex; justify-content:space-between; align-items:center; padding:8px 6px; border-bottom:1px solid #eee; }
+.files li .left{ font-size:14px; color:#333; }
+.files li .actions a, .files li .actions button{ margin-left:8px; text-decoration:none; color:#0a66c2; background:transparent; border:none; cursor:pointer; }
+.files li.empty{ color:#666; padding:8px 0; }
+
+
+/* PYQ panel (box3) */
+.pyq-panel{
+  max-width: 1100px;
+  margin: 24px auto;
+  background: #fff;
+  color:#111;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.pyq-panel h2{ margin:0 0 12px 0; font-size:20px; }
+.pyq-controls{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+.primary-btn{
+  background:#0a66c2;
+  color:#fff;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+.small-btn{
+  background:#f0f0f0;
+  border:1px solid #ddd;
+  padding:6px 8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* Important points (box4) */
+.imp-panel{
+  max-width: 1100px;
+  margin: 24px auto;
+  background: #fff;
+  color:#111;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+.imp-panel textarea{
+  width:100%;
+  min-height:100px;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ddd;
+  resize:vertical;
+}
+.imp-actions{ margin-top:8px; display:flex; gap:8px; }
+.imp-actions button{ padding:8px 10px; border-radius:6px; cursor:pointer; background:#3d2b20; color:#fff; border:none; }
+.imp-list{ list-style:none; padding:0; margin-top:12px; }
+.imp-list li{ background:#f7f7e7; padding:8px 10px; border-radius:6px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; }
+.imp-list li button{ background:transparent; border:none; color:#c0392b; cursor:pointer; }
+
+/* reuse .files styles already present for lists */
+/* ...existing code... */
